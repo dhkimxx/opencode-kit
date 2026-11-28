@@ -3,6 +3,13 @@
 All notable changes to this project are listed here.
 This project follows [Semantic Versioning](https://semver.org).
 
+## [0.6.0] - 2026-11-28
+
+### Changed
+
+- `install.sh` installs opencode-lodestar v0.4.3, which works with OpenCode 2.2.6 and newer. Before, lodestar loaded on those versions but quietly added nothing. opencode-ask stays at v0.3.3 and opencode-delete at v0.1.0.
+- OpenCode 2.4.2 is now the tested version, and an older OpenCode is upgraded to it. All three plugins were checked with OpenCode 2.4.2: opencode-ask and opencode-delete open in its TUI, and opencode-lodestar restores its context in its server. 2.1.2 is still the oldest version `install.sh` accepts.
+
 ## [0.5.0] - 2026-11-01
 
 ### Changed
@@ -41,6 +48,7 @@ This project follows [Semantic Versioning](https://semver.org).
 - Before installing, it removes every other copy of these plugins: other entries in your settings, clones in OpenCode's plugins folder, and downloaded copies in OpenCode's cache.
 - `--only` installs some of the plugins, `--uninstall` removes them, and `--dry-run` shows what would change.
 
+[0.6.0]: https://github.com/dhkimxx/opencode-kit/releases/tag/v0.6.0
 [0.5.0]: https://github.com/dhkimxx/opencode-kit/releases/tag/v0.5.0
 [0.4.0]: https://github.com/dhkimxx/opencode-kit/releases/tag/v0.4.0
 [0.3.0]: https://github.com/dhkimxx/opencode-kit/releases/tag/v0.3.0
